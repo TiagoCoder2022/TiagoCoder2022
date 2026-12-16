@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 848 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 175 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 848 contributions in the last 12 months, 212 active days, longest streak 6 days, 21 stars, 9 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 175 contributions in the last 12 months, 29 active days, longest streak 3 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -35,12 +35,14 @@
 
 #### Flight log
 
-- `MSN-01` **[sample-repo-3](#)** · Sample repository, replaced by real data.  
-  <sub>JavaScript · ★ 3</sub>
-- `MSN-02` **[sample-repo-2](#)** · Sample repository, replaced by real data.  
-  <sub>JavaScript · ★ 2</sub>
-- `MSN-03` **[sample-repo-1](#)** · Sample repository, replaced by real data.  
-  <sub>JavaScript · ★ 1</sub>
+- `MSN-01` **[Landing-Page-Headphone](https://github.com/TiagoCoder2022/Landing-Page-Headphone)** · Responsive Landing Page Using HTML CSS & JavaScript 🎧 | Headphones Website Design  
+  <sub>CSS · ★ 4</sub>
+- `MSN-02` **[FSW-Foods](https://github.com/TiagoCoder2022/FSW-Foods)** · This is an IFood clone app  
+  <sub>TypeScript · ★ 3</sub>
+- `MSN-03` **[personal-website](https://github.com/TiagoCoder2022/personal-website)**  
+  <sub>TypeScript · ★ 2</sub>
+- `MSN-04` **[finance-ai](https://github.com/TiagoCoder2022/finance-ai)** · SaaS de Gestão Financeira!  
+  <sub>TypeScript · ★ 1</sub>
 
 <p align="center">
 <picture>
