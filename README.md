@@ -1,23 +1,23 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 175 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 176 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Tiago Alves</b> · Full Stack Developer</p>
-<p align="center"><a href="https://linkedin.com/in/tiago-alves-142ba3248/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/_tiagoalves">Instagram</a> &nbsp;·&nbsp; <a href="https://twitter.com/_tiago_a">X</a> &nbsp;·&nbsp; <a href="mailto:tiagonewalves@hotmail.com">Email</a></p>
+<p align="center"><a href="https://linkedin.com/in/tiago-dev/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/_tgalvs">Instagram</a> &nbsp;·&nbsp; <a href="https://twitter.com/_tiago_a">X</a> &nbsp;·&nbsp; <a href="mailto:tiagodev.alves@gmail.com">Email</a></p>
 
-> **Mission brief.** Full-stack developer fueled by a passion for programming and a bottomless cup of coffee.
+> **Mission brief.** Full Stack Developer with 2+ years of professional experience building web applications with React, TypeScript, Java, and Spring Boot. I enjoy turning complex problems into practical, maintainable software.
 >
-> **Current objective.** Building my portfolio and learning Vue and Java.
+> **Current objective.** Working primarily with backend development at JallCard, using Java, Scala, Quarkus and PostgreSQL in a microservices environment. Also exploring modern frontend solutions with React and Next.js through personal projects.
 
 #### Telemetry
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 175 contributions in the last 12 months, 29 active days, longest streak 3 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 176 contributions in the last 12 months, 30 active days, longest streak 3 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
