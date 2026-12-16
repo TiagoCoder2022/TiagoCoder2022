@@ -33,6 +33,15 @@
 
 </details>
 
+#### Stack
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-stack-dark.svg">
+  <img alt="Stack: React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Redux, Java, Spring Boot, Scala, Node.js, NestJS, PostgreSQL, MongoDB, Redis, Kafka, RabbitMQ, Docker, Kubernetes, GitHub Actions, Git, AWS, Vite." src="./assets/singularity-stack-light.svg" width="100%">
+</picture>
+</p>
+
 #### Flight log
 
 - `MSN-01` **[Landing-Page-Headphone](https://github.com/TiagoCoder2022/Landing-Page-Headphone)** · Responsive Landing Page Using HTML CSS & JavaScript 🎧 | Headphones Website Design  
