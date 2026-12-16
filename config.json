@@ -1,0 +1,16 @@
+{
+  "login": "TiagoCoder2022",
+  "name": "Tiago Alves",
+  "headline": "Full Stack Developer",
+  "intro": "Full-stack developer fueled by a passion for programming and a bottomless cup of coffee.",
+  "now": "Building my portfolio and learning Vue and Java.",
+  "featured": [],
+  "missionName": "",
+  "signoff": "See you on the other side",
+  "links": [
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/tiago-alves-142ba3248/" },
+    { "label": "Instagram", "url": "https://instagram.com/_tiagoalves" },
+    { "label": "X", "url": "https://twitter.com/_tiago_a" },
+    { "label": "Email", "url": "mailto:tiagonewalves@hotmail.com" }
+  ]
+}
