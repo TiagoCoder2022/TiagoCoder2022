@@ -2,15 +2,15 @@
   "login": "TiagoCoder2022",
   "name": "Tiago Alves",
   "headline": "Full Stack Developer",
-  "intro": "Full-stack developer fueled by a passion for programming and a bottomless cup of coffee.",
-  "now": "Building my portfolio and learning Vue and Java.",
+  "intro": "Full Stack Developer with 2+ years of professional experience building web applications with React, TypeScript, Java, and Spring Boot. I enjoy turning complex problems into practical, maintainable software.",
+  "now": "Working primarily with backend development at JallCard, using Java, Scala, Quarkus and PostgreSQL in a microservices environment. Also exploring modern frontend solutions with React and Next.js through personal projects.",
   "featured": [],
   "missionName": "",
   "signoff": "See you on the other side",
   "links": [
-    { "label": "LinkedIn", "url": "https://linkedin.com/in/tiago-alves-142ba3248/" },
-    { "label": "Instagram", "url": "https://instagram.com/_tiagoalves" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/tiago-dev/" },
+    { "label": "Instagram", "url": "https://instagram.com/_tgalvs" },
     { "label": "X", "url": "https://twitter.com/_tiago_a" },
-    { "label": "Email", "url": "mailto:tiagonewalves@hotmail.com" }
+    { "label": "Email", "url": "mailto:tiagodev.alves@gmail.com" }
   ]
 }
