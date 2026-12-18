@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 178 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 183 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 178 contributions in the last 12 months, 30 active days, longest streak 3 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 183 contributions in the last 12 months, 31 active days, longest streak 3 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -35,14 +35,18 @@
 
 #### Flight log
 
-- `MSN-01` **[Landing-Page-Headphone](https://github.com/TiagoCoder2022/Landing-Page-Headphone)** · Responsive Landing Page Using HTML CSS & JavaScript 🎧 | Headphones Website Design  
-  <sub>CSS · ★ 4</sub>
-- `MSN-02` **[FSW-Foods](https://github.com/TiagoCoder2022/FSW-Foods)** · This is an IFood clone app  
+- `MSN-01` **[FSW-Foods](https://github.com/TiagoCoder2022/FSW-Foods)** · This is an IFood clone app  
   <sub>TypeScript · ★ 3</sub>
-- `MSN-03` **[personal-website](https://github.com/TiagoCoder2022/personal-website)**  
+- `MSN-02` **[personal-website](https://github.com/TiagoCoder2022/personal-website)**  
   <sub>TypeScript · ★ 2</sub>
-- `MSN-04` **[finance-ai](https://github.com/TiagoCoder2022/finance-ai)** · SaaS de Gestão Financeira!  
+- `MSN-03` **[finance-ai](https://github.com/TiagoCoder2022/finance-ai)** · SaaS de Gestão Financeira!  
   <sub>TypeScript · ★ 1</sub>
+- `MSN-04` **[fsw-store](https://github.com/TiagoCoder2022/fsw-store)** · This is the computer peripherals e-commerce developed during Full Stack Week.  
+  <sub>TypeScript · ★ 1</sub>
+- `MSN-05` **[fsw-trips](https://github.com/TiagoCoder2022/fsw-trips)** · Fullstack project for a travel and accommodation search webpage  
+  <sub>TypeScript · ★ 1</sub>
+- `MSN-06` **[finance-app-api](https://github.com/TiagoCoder2022/finance-app-api)** · A Finance App API   
+  <sub>JavaScript</sub>
 
 <p align="center">
 <picture>
