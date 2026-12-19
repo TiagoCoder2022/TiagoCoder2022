@@ -7,6 +7,7 @@
 
 <p align="center"><b>Tiago Alves</b> · Full Stack Developer</p>
 <p align="center"><a href="https://linkedin.com/in/tiago-dev/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/_tgalvs">Instagram</a> &nbsp;·&nbsp; <a href="https://twitter.com/_tiago_a">X</a> &nbsp;·&nbsp; <a href="mailto:tiagodev.alves@gmail.com">Email</a></p>
+<p align="center"><a href="https://linkedin.com/in/tiago-dev/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/_tgalvs">Instagram</a> &nbsp;·&nbsp; <a href="https://twitter.com/_tiago_a">X</a> &nbsp;·&nbsp; <a href="mailto:tiagodev.alves@gmail.com">Email</a></p>
 
 > **Mission brief.** Full Stack Developer with 2+ years of professional experience building web applications with React, TypeScript, Java, and Spring Boot. I enjoy turning complex problems into practical, maintainable software.
 >
