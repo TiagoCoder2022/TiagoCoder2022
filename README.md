@@ -1,24 +1,24 @@
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 848 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
+    <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 192 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Tiago Alves</b> · Full Stack Developer</p>
-<p align="center"><a href="https://linkedin.com/in/tiago-alves-142ba3248/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/_tiagoalves">Instagram</a> &nbsp;·&nbsp; <a href="https://twitter.com/_tiago_a">X</a> &nbsp;·&nbsp; <a href="mailto:tiagonewalves@hotmail.com">Email</a></p>
+<p align="center"><a href="https://linkedin.com/in/tiago-dev/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/_tgalvs">Instagram</a> &nbsp;·&nbsp; <a href="https://twitter.com/_tiago_a">X</a> &nbsp;·&nbsp; <a href="mailto:tiagodev.alves@gmail.com">Email</a></p>
 
-> **Mission brief.** Full-stack developer fueled by a passion for programming and a bottomless cup of coffee.
+> **Mission brief.** Full Stack Developer with 2+ years of professional experience building web applications with React, TypeScript, Java, and Spring Boot. I enjoy turning complex problems into practical, maintainable software.
 >
-> **Current objective.** Building my portfolio and learning Vue and Java.
+> **Current objective.** Working primarily with backend development at JallCard, using Java, Scala, Quarkus and PostgreSQL in a microservices environment. Also exploring modern frontend solutions with React and Next.js through personal projects.
 
 #### Telemetry
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 848 contributions in the last 12 months, 212 active days, longest streak 6 days, 21 stars, 9 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
+    <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 192 contributions in the last 12 months, 32 active days, longest streak 4 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  </picture>
 </p>
 
 <details>
@@ -33,14 +33,29 @@
 
 </details>
 
+#### Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-stack-dark.svg">
+    <img alt="Technologies I work with" src="./assets/singularity-telemetry-light.svg" width="100%">
+  </picture>
+</p>
+
 #### Flight log
 
-- `MSN-01` **[sample-repo-3](#)** · Sample repository, replaced by real data.  
-  <sub>JavaScript · ★ 3</sub>
-- `MSN-02` **[sample-repo-2](#)** · Sample repository, replaced by real data.  
-  <sub>JavaScript · ★ 2</sub>
-- `MSN-03` **[sample-repo-1](#)** · Sample repository, replaced by real data.  
-  <sub>JavaScript · ★ 1</sub>
+- `MSN-01` **[FSW-Foods](https://github.com/TiagoCoder2022/FSW-Foods)** · This is an IFood clone app  
+  <sub>TypeScript · ★ 3</sub>
+- `MSN-02` **[personal-website](https://github.com/TiagoCoder2022/personal-website)**  
+  <sub>TypeScript · ★ 2</sub>
+- `MSN-03` **[finance-ai](https://github.com/TiagoCoder2022/finance-ai)** · SaaS de Gestão Financeira!  
+  <sub>TypeScript · ★ 1</sub>
+- `MSN-04` **[fsw-store](https://github.com/TiagoCoder2022/fsw-store)** · This is the computer peripherals e-commerce developed during Full Stack Week.  
+  <sub>TypeScript · ★ 1</sub>
+- `MSN-05` **[fsw-trips](https://github.com/TiagoCoder2022/fsw-trips)** · Fullstack project for a travel and accommodation search webpage  
+  <sub>TypeScript · ★ 1</sub>
+- `MSN-06` **[finance-app-api](https://github.com/TiagoCoder2022/finance-app-api)** · A Finance App API   
+  <sub>JavaScript</sub>
 
 <p align="center">
 <picture>
