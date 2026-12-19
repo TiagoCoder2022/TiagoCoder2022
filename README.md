@@ -33,6 +33,15 @@
 
 </details>
 
+#### Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-stack-dark.svg">
+    <img alt="Technologies I work with" src="./assets/singularity-telemetry-light.svg" width="100%">
+  </picture>
+</p>
+
 #### Flight log
 
 - `MSN-01` **[FSW-Foods](https://github.com/TiagoCoder2022/FSW-Foods)** · This is an IFood clone app  
