@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 183 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Tiago Alves: Full Stack Developer. Cinematic title card: a black hole whose accretion disk is drawn from 192 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 183 contributions in the last 12 months, 31 active days, longest streak 3 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 192 contributions in the last 12 months, 32 active days, longest streak 4 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
