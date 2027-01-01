@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon IV: 4 years on GitHub, 204 contributions in the last 12 months, 34 active days, longest streak 5 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon V: 5 years on GitHub, 204 contributions in the last 12 months, 34 active days, longest streak 5 days, 13 stars, 28 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
